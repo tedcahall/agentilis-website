@@ -314,3 +314,20 @@
 
 /* Bold lead-in, plain detail inside a step */
 .cs-steps__detail { font-weight: 400; color: var(--text); }
+
+/* Company intelligence case study: sources list, full-width report list, tighter spacing (Dec 18, 2026) */
+.cs-src .cs-report-cols { gap: 0 64px; }
+.cs-src .cs-report li { border-top: none; padding: 5px 0; grid-template-columns: 40px 1fr; }
+.cs-src .cs-report li:first-child { padding-top: 0; }
+.cs-src .cs-report__num { font-size: 17px; }
+.cs-src .cs-src__desc { display: inline; font-weight: 400; font-size: 14px; color: var(--text-muted); margin: 0; }
+@media (max-width: 860px) { .cs-src .cs-report-cols .cs-report + .cs-report li:first-child { border-top: none; padding-top: 5px; } }
+.cs-src__intro { margin-bottom: 24px; }
+.cs-report__name { font-size: 16px; }
+.cs-src .cs-src__desc { font-size: 15px; }
+.cs-rep .cs-report-cols { gap: 0 64px; }
+.cs-ba-sec { border-bottom: none; padding-bottom: 28px; }
+.cs-ba-sec + .cs-numbers { padding-top: 28px; }
+.cs-numbers .cs-glance { margin-bottom: 20px; }
+.cs-rep { padding-top: 32px; padding-bottom: 56px; }
+.cs-rep + .cs-section { padding-top: 56px; }
