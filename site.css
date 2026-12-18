@@ -771,3 +771,6 @@ a { color: inherit; text-decoration: none; }
 }
 .footer-legal a:hover { opacity: 1; }
 .footer-legal span { color: var(--text); opacity: 0.3; }
+
+.bottom-cta__sub a { color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.bottom-cta__sub a:hover { opacity: 0.8; }
