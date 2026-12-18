@@ -298,3 +298,16 @@
 @media (max-width: 960px) {
   .cs-hero-split { grid-template-columns: 1fr; gap: 32px; }
 }
+
+/* What the Report Covers: numbered report sections, two lists of 8 that stack on mobile */
+.cs-report { list-style: none; padding: 0; margin: 0; }
+.cs-report li { display: grid; grid-template-columns: 44px 1fr; align-items: baseline; padding: 11px 0; border-top: 1px solid var(--rule); }
+.cs-report li:first-child { border-top: none; padding-top: 0; }
+.cs-report__num { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 600; color: var(--accent); }
+.cs-report__name { font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 600; color: var(--primary); }
+.cs-report__note { font-weight: 400; font-size: 13px; color: var(--text-muted); }
+.cs-report-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+@media (max-width: 860px) {
+  .cs-report-cols { grid-template-columns: 1fr; }
+  .cs-report-cols .cs-report + .cs-report li:first-child { border-top: 1px solid var(--rule); padding-top: 11px; }
+}
