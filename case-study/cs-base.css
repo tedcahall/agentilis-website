@@ -311,3 +311,6 @@
   .cs-report-cols { grid-template-columns: 1fr; }
   .cs-report-cols .cs-report + .cs-report li:first-child { border-top: 1px solid var(--rule); padding-top: 11px; }
 }
+
+/* Bold lead-in, plain detail inside a step */
+.cs-steps__detail { font-weight: 400; color: var(--text); }
