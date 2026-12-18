@@ -331,3 +331,8 @@
 .cs-numbers .cs-glance { margin-bottom: 20px; }
 .cs-rep { padding-top: 32px; padding-bottom: 56px; }
 .cs-rep + .cs-section { padding-top: 56px; }
+
+/* Single-line steps: center each step's text on its number */
+.cs-steps--center li { align-items: center; }
+.cs-steps--center li::before { line-height: 1; }
+.cs-steps--center .cs-steps__who { margin-bottom: 0; }
