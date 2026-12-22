@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Discovery | Agentilis</title>
+  <meta name="description" content="A fixed-scope, fixed-fee engagement that identifies where AI can increase revenue, lower costs, and improve productivity in your business.">
+  <!-- Not launched: remove this noindex line, add the page to sitemap.xml, and link to it from /services/ when it goes live. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://agentilis.ai/services/ai-discovery/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Agentilis">
+  <meta property="og:title" content="AI Discovery | Agentilis">
+  <meta property="og:description" content="A fixed-scope, fixed-fee engagement that identifies where AI can increase revenue, lower costs, and improve productivity in your business.">
+  <meta property="og:url" content="https://agentilis.ai/services/ai-discovery/">
+  <meta property="og:image" content="https://agentilis.ai/assets/agentilis-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Agentilis: AI Advisory and Automation for Executives. From AI operators who build.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/site.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JR2JH7LK2F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JR2JH7LK2F');
+  </script>
+  <style>
+    /* AI Discovery page styles */
+    .page-header__sub { max-width: 720px; opacity: 0.8; }
+    .page-header .btn-primary { margin-top: 36px; }
+    .page-header__eyebrow a:hover { opacity: 0.75; }
+
+    .dsc-text { font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.75; color: var(--text); opacity: 0.8; max-width: 760px; }
+
+    .dsc-terms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--rule); border-bottom: 1px solid var(--rule); }
+    .dsc-terms div { background: var(--bg); padding: 24px 28px; }
+    .dsc-terms strong { display: block; font-family: 'Playfair Display', serif; font-size: 24px; color: var(--primary); line-height: 1.2; }
+    .dsc-terms span { display: block; font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.55; color: var(--text-muted); margin-top: 6px; }
+
+    .dsc-list { list-style: none; }
+    .dsc-list li { font-family: 'Inter', sans-serif; font-size: 15px; line-height: 1.6; color: var(--text); padding: 10px 0 10px 18px; border-bottom: 1px solid var(--rule); position: relative; }
+    .dsc-list li::before { content: ''; position: absolute; left: 0; top: 19px; width: 5px; height: 5px; background: var(--accent); }
+    .dsc-list li:last-child { border-bottom: none; }
+    .dsc-list sup { font-size: 10px; line-height: 0; }
+    .dsc-list sup a { color: var(--primary); padding: 0 2px; }
+
+    .dsc-h3 { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; line-height: 1.25; color: var(--primary); margin-bottom: 10px; }
+
+    .dsc-uses { display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px; background: var(--rule); border: 1px solid var(--rule); }
+    .dsc-uses > div { background: var(--bg); padding: 28px 28px 20px; grid-column: span 2; }
+    .dsc-uses > .dsc-half { grid-column: span 3; }
+    .dsc-notes { list-style: none; margin-top: 20px; }
+    .dsc-notes li { font-family: 'Inter', sans-serif; font-size: 13px; line-height: 1.7; color: var(--text-muted); }
+    .dsc-notes a { text-decoration: underline; text-underline-offset: 2px; }
+
+    .dsc-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .dsc-card { background: var(--card-bg); padding: 32px 28px; }
+    .dsc-card h3 { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; line-height: 1.2; color: var(--primary); margin-bottom: 10px; }
+    .dsc-card p { font-family: 'Inter', sans-serif; font-size: 15px; line-height: 1.65; color: var(--text); opacity: 0.8; }
+    .dsc-card .dsc-lead { font-weight: 600; color: var(--primary); opacity: 1; margin-bottom: 10px; }
+
+    .dsc-split { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+
+    .dsc-table { width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif; font-size: 15px; line-height: 1.55; color: var(--text); }
+    .dsc-table th { text-align: left; font-weight: 600; color: var(--primary); padding: 12px 24px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    .dsc-table thead th { font-size: 13px; color: var(--text-muted); border-bottom: 1px solid var(--rule-strong); }
+    .dsc-table td { padding: 12px 24px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    .dsc-after { margin-top: 24px; }
+
+    .dsc-steps { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px; margin-bottom: 40px; }
+    .dsc-steps li { border-top: 2px solid var(--primary); padding-top: 18px; }
+    .dsc-steps span { font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 700; color: var(--accent); line-height: 1; display: block; margin-bottom: 12px; }
+    .dsc-steps p { font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.6; color: var(--text); opacity: 0.8; }
+    .dsc-steps .dsc-h3 { font-size: 20px; margin-bottom: 6px; }
+
+    .dsc-choice { background: var(--primary); padding: 56px 0; }
+    .dsc-choice h2, .dsc-choice h3, .dsc-choice p { color: var(--bg); }
+    .dsc-choice h2 { margin-bottom: 32px; }
+    .dsc-choice p { font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.7; opacity: 0.85; }
+
+    .dsc-lead-row { display: flex; gap: 32px; align-items: flex-start; }
+    .dsc-lead-row img { width: 140px; height: 140px; object-fit: cover; flex-shrink: 0; }
+    .dsc-lead-row .dsc-list { margin-top: 4px; }
+
+    .dsc-more { font-family: 'Inter', sans-serif; font-size: 14px; margin-top: 12px; }
+
+    @media (max-width: 960px) {
+      .dsc-uses > div, .dsc-uses > .dsc-half { grid-column: 1 / -1; }
+      .dsc-three { grid-template-columns: 1fr; gap: 16px; }
+      .dsc-split { grid-template-columns: 1fr; gap: 36px; }
+      .dsc-steps { grid-template-columns: 1fr; gap: 20px; }
+      .dsc-steps li { display: grid; grid-template-columns: 36px 1fr; }
+      .dsc-steps span { grid-row: span 2; }
+    }
+    @media (max-width: 640px) {
+      .dsc-terms { grid-template-columns: 1fr; }
+      .dsc-terms div { padding: 18px 24px; }
+      .dsc-table thead { display: none; }
+      .dsc-table tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+      .dsc-table th, .dsc-table td { display: block; padding: 0; border: none; }
+      .dsc-lead-row { flex-direction: column; gap: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="container">
+    <div class="site-nav__inner">
+      <a href="/" class="wordmark">Agentilis</a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/services/" class="active">Services</a></li>
+        <li><a href="/case-study/">Case Studies</a></li>
+        <li><a href="/team/">Team</a></li>
+        <li><a href="/agents/">Agents</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header-band">
+  <div class="container">
+    <div class="page-header">
+      <div class="page-header__eyebrow"><a href="/services/">Services</a></div>
+      <h1 class="page-header__title">AI Discovery</h1>
+      <p class="page-header__sub">Understand where AI can increase revenue, lower costs, and improve productivity in your business. We interview your leaders and staff, review how the work is done, and recommend where to apply AI.</p>
+      <a href="https://calendar.app.google/2xVYguWvJqiLQVHb7" class="btn-primary" target="_blank" rel="noopener">Schedule a 30-Minute Conversation</a>
+    </div>
+  </div>
+</div>
+
+<div class="dsc-terms">
+  <div><strong>Fixed scope</strong><span>The departments and people are agreed in advance.</span></div>
+  <div><strong>Fixed fee</strong><span>One fee covers the entire Discovery.</span></div>
+  <div><strong>Fixed timeline</strong><span>The schedule is set before the work begins.</span></div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section__title">How AI can accelerate your business</h2>
+    </div>
+    <p class="dsc-text" style="margin-bottom:32px">AI can take on work that was too slow, too costly, or too risky before. A Discovery identifies which of these uses apply to your company.</p>
+    <div class="dsc-uses">
+      <div class="dsc-half">
+        <h3 class="dsc-h3">KPI monitoring and alerting</h3>
+        <ul class="dsc-list">
+          <li>Live KPIs drawn from finance, sales, and operations systems</li>
+          <li>Alerts when margin, cash, or pipeline is off plan, in time to act</li>
+        </ul>
+      </div>
+      <div class="dsc-half">
+        <h3 class="dsc-h3">System integration</h3>
+        <ul class="dsc-list">
+          <li>ERP, CRM, HR, and billing systems connected at lower cost and risk</li>
+          <li>Data reconciled between systems automatically</li>
+          <li>Systems combined before an IPO or sale to improve margins<sup><a href="#source-1" aria-label="Source 1">1</a></sup></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="dsc-h3">Workflow automation and agents</h3>
+        <ul class="dsc-list">
+          <li><strong>Finance:</strong> cash forecasts and variance reports</li>
+          <li><strong>Accounting:</strong> invoice matching, reconciliations, and a faster month-end close<sup><a href="#source-2" aria-label="Source 2">2</a></sup></li>
+          <li><strong>HR:</strong> payroll, onboarding, benefits, and policy questions</li>
+          <li><strong>Marketing:</strong> campaign content, social media, and lead scoring</li>
+          <li><strong>Sales:</strong> proposals, CRM updates, and follow-up</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="dsc-h3">Software and product</h3>
+        <ul class="dsc-list">
+          <li>AI agents across requirements, code, tests, and release</li>
+          <li>Code written 10 to 100 times faster<sup><a href="#source-3" aria-label="Source 3">3</a></sup></li>
+          <li>Customer feedback to requirements to prototype in days</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="dsc-h3">IT, network, and cloud</h3>
+        <ul class="dsc-list">
+          <li>AI agent system and network administration</li>
+          <li>Related alerts grouped by cause, with faster resolution<sup><a href="#source-4" aria-label="Source 4">4</a></sup></li>
+          <li>Idle and oversized cloud resources found and removed<sup><a href="#source-5" aria-label="Source 5">5</a></sup></li>
+          <li>Simpler cloud environments that need fewer staff hours</li>
+        </ul>
+      </div>
+    </div>
+    <ol class="dsc-notes">
+      <li id="source-1">1. One company cut a software migration from 6 to 8 months to a few days (<a href="https://aws.amazon.com/blogs/migration-and-modernization/aws-transform-one-year-milestone/" target="_blank" rel="noopener">AWS</a>).</li>
+      <li id="source-2">2. Month-end close 7.5 days faster with AI (<a href="https://news.stanford.edu/stories/2025/06/ai-accounting-bookkeeping-benefits-jobs" target="_blank" rel="noopener">Stanford and MIT, 2025</a>).</li>
+      <li id="source-3">3. A 535,000-line rewrite took 11 days, against an estimated year for three engineers (<a href="https://bun.com/blog/bun-in-rust" target="_blank" rel="noopener">Bun, July 2026</a>).</li>
+      <li id="source-4">4. Issues resolved about 25% faster (<a href="https://newrelic.com/blog/ai/new-relic-ai-impact-report-2026" target="_blank" rel="noopener">New Relic, 2026</a>).</li>
+      <li id="source-5">5. An estimated 29% of cloud spending is wasted (<a href="https://www.flexera.com/about-us/press-center/flexera-finds-cloud-value-is-rising-while-ai-waste-grows" target="_blank" rel="noopener">Flexera, 2026</a>).</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section__title">Three types of improvement in every department</h2>
+    </div>
+    <div class="dsc-three">
+      <div class="dsc-card">
+        <h3>Increase revenue</h3>
+        <p class="dsc-lead">More per customer, and more customers.</p>
+        <p>Faster follow-up on sales leads, better proposals, and higher utilization.</p>
+      </div>
+      <div class="dsc-card">
+        <h3>Reduce costs</h3>
+        <p class="dsc-lead">Spend less to run the business.</p>
+        <p>Fewer manual integrations, fewer errors, and less time to completion.</p>
+      </div>
+      <div class="dsc-card">
+        <h3>Improve productivity</h3>
+        <p class="dsc-lead">More done with your team.</p>
+        <p>Faster proposals and reports, less manual data entry, and faster product releases.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section__title">What we do, and what you receive</h2>
+    </div>
+    <div class="dsc-split">
+      <div>
+        <h3 class="dsc-h3">The work</h3>
+        <ul class="dsc-list">
+          <li>Interview your leaders and staff</li>
+          <li>Conduct a baseline AI employee survey</li>
+          <li>Review your systems, data, and policies</li>
+          <li>Review high-level workflows and processes</li>
+          <li>Identify where AI can provide leverage</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="dsc-h3">Detailed Recommendation Report</h3>
+        <ul class="dsc-list">
+          <li>Current AI use and ownership</li>
+          <li>AI governance, security, and policy</li>
+          <li>Technology systems catalog and review</li>
+          <li>AI workflow identification from the working sessions</li>
+          <li>Employee adoption and survey review</li>
+          <li>Recommendations, each with its relative value in added revenue, lower costs, or higher productivity</li>
+        </ul>
+        <h3 class="dsc-h3" style="margin-top:32px">Executive Summary Deck</h3>
+        <p class="dsc-text">The main findings, presented to your leadership team, with recommendations you can act on in the short term.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section__title">We speak with the people who run each part of your business</h2>
+    </div>
+    <table class="dsc-table">
+      <thead><tr><th scope="col">Leader</th><th scope="col">Department</th><th scope="col">What we discuss</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">CEO</th><td>Company</td><td>Business vision and goals</td></tr>
+        <tr><th scope="row">CFO</th><td>Finance and Accounting</td><td>Reporting, close, revenue cycle, and costs</td></tr>
+        <tr><th scope="row">COO</th><td>Business Operations and Customer Service</td><td>Manual work, delays, and service quality</td></tr>
+        <tr><th scope="row">CRO</th><td>Sales and Marketing</td><td>New clients, faster process, and easier onboarding</td></tr>
+        <tr><th scope="row">CHRO or CPO</th><td>Human Resources</td><td>Hiring, training, and cultural readiness for AI</td></tr>
+        <tr><th scope="row">General Counsel</th><td>Legal</td><td>Contracts, compliance, and AI policy</td></tr>
+        <tr><th scope="row">CIO or CTO</th><td>Technology and Engineering</td><td>Systems, data, security, and current AI tools</td></tr>
+        <tr><th scope="row">Head of Product</th><td>Product</td><td>Product plans and speed of release</td></tr>
+      </tbody>
+    </table>
+    <p class="dsc-text dsc-after">We add managers and staff who know how the work is done each day. The list follows your organization, so a Discovery can cover one department or the entire company.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section__title">How it works</h2>
+    </div>
+    <ol class="dsc-steps">
+      <li><span>1</span><h3 class="dsc-h3">Scoping discussion</h3><p>We agree on the departments, the people to interview, and the fee.</p></li>
+      <li><span>2</span><h3 class="dsc-h3">Interviews</h3><p>We meet with leaders and staff for 30 to 60 minutes each.</p></li>
+      <li><span>3</span><h3 class="dsc-h3">Review</h3><p>We examine systems, data, tools, and AI policies.</p></li>
+      <li><span>4</span><h3 class="dsc-h3">Analysis</h3><p>We identify improvements and weigh their relative value.</p></li>
+      <li><span>5</span><h3 class="dsc-h3">Presentation</h3><p>We present the findings and recommendations to your leadership team.</p></li>
+    </ol>
+    <div class="dsc-split">
+      <div>
+        <h3 class="dsc-h3">Timeline and fee</h3>
+        <p class="dsc-text">The number of departments and interviews sets both. We agree on them in the scoping discussion, before the work begins.</p>
+      </div>
+      <div>
+        <h3 class="dsc-h3">What we need from you</h3>
+        <p class="dsc-text">An executive sponsor, an email account, a person to coordinate schedules, and 30 to 60 minutes from most participants.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dsc-choice">
+  <div class="container">
+    <h2 class="section__title">Discovery shows you what to do. You choose who does it.</h2>
+    <div class="dsc-split">
+      <div>
+        <h3 class="dsc-h3">Agentilis</h3>
+        <p>We carry out the recommendations you choose, as a separate engagement with its own scope and price.</p>
+      </div>
+      <div>
+        <h3 class="dsc-h3">Another firm, or your own team</h3>
+        <p>You take the report and implement it with whomever you prefer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section__title">Who leads the Discovery</h2>
+    </div>
+    <div class="dsc-lead-row">
+      <img src="/ted-cahall.jpg" alt="Ted Cahall">
+      <div>
+        <h3 class="dsc-h3">Ted Cahall, Founder</h3>
+        <ul class="dsc-list">
+          <li>Former Corporate Vice President at Microsoft, COO at Digital River, and CTO at AOL and CNET Networks</li>
+          <li>Twice managed a $1 billion P&amp;L</li>
+          <li>Two US patents</li>
+        </ul>
+        <p class="dsc-more"><a href="/founder/" class="inline-link">Read more about Ted</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="bottom-cta">
+    <h2 class="bottom-cta__title">Begin with a conversation.</h2>
+    <p class="bottom-cta__sub">Book a 30-minute AI exploratory call with Ted to talk about how and where AI fits in your business.<br class="cta-break"> You will receive a <a href="/case-study/company-intelligence-report/">free Company Intelligence Report</a>, a $250 value, on any US company you choose.</p>
+    <a href="https://calendar.app.google/2xVYguWvJqiLQVHb7" class="btn-primary" target="_blank" rel="noopener">Schedule a 30-Minute Conversation</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__inner">
+      <span class="footer-wordmark">Agentilis</span>
+      <span class="footer-tagline">Characterized by action.</span>
+      <span class="footer-copy">&copy; 2026 Agentilis</span>
+    </div>
+    <div class="footer-legal">
+      <a href="/privacy-policy/">Privacy Policy</a>
+      <span>&nbsp;|&nbsp;</span>
+      <a href="/terms-conditions/">Terms and Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('navToggle');
+  var menu = document.querySelector('.nav-links');
+  if(btn && menu){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      btn.classList.toggle('open');
+      menu.classList.toggle('open');
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        btn.classList.remove('open');
+        menu.classList.remove('open');
+      });
+    });
+    document.addEventListener('click', function(e){
+      if(!btn.contains(e.target) && !menu.contains(e.target)){
+        btn.classList.remove('open');
+        menu.classList.remove('open');
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
