@@ -792,3 +792,8 @@ a { color: inherit; text-decoration: none; }
 .proof-item__label { font-size: 13px; }
 .bottom-cta__sub a { color: var(--primary) !important; }
 .hero__sub, .alt-hero .hero__sub, .hero__qualifier, .alt-founder p, .page-header__sub { opacity: 1 !important; color: var(--bg) !important; }
+
+/* Burnt Copper accent (Ted, Dec 22, 2026): CTA buttons and the short rule under page-header eyebrows */
+:root { --copper: #B5653A; }
+.btn-primary, .section .btn-primary, .bottom-cta .btn-primary { background: var(--copper); color: #FFFFFF; }
+.page-header__eyebrow::after { content: ""; display: block; width: 48px; height: 3px; background: var(--copper); margin-top: 10px; }
