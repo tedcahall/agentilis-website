@@ -777,3 +777,17 @@ a { color: inherit; text-decoration: none; }
 
 /* CTA line break after the first sentence; on phones the text flows normally */
 @media (max-width: 640px) { .bottom-cta__sub .cta-break { display: none; } }
+
+
+/* Readability (Ted, Dec 22, 2026): all reading text at full Near Black, no fading. Placed last so it overrides page styles. */
+.about-body, .about-lead, .about-section__body, .agent-card__desc, .agentic-section__body,
+.alt-body p, .alt-card__body, .alt-founder p, .alt-help-col__tag, .alt-hero .hero__sub, .alt-service__desc, .alt-why p,
+.bottom-cta__sub, .card-body, .card-date, .consent-text, .contact-intro__note, .contact-intro__sub,
+.cs-agent__role, .cs-body, .cs-caption, .cs-card__fmt, .cs-card__sub, .cs-glance-facts dt, .cs-glance__label, .cs-hub-group,
+.cs-hub-note, .cs-quote cite, .cs-report__note, .cs-sources span, .cs-split__col li, .cs-src .cs-src__desc, .cs-steps__what,
+.form-label, .form-success__body, .founder-linkedin, .hero__qualifier, .hero__sub, .legal-body p, .legal-body ul,
+.linkedin-link, .named-after, .page-header__sub, .principal-card__bio, .proof-item__label, .quote-handle, .quote-text,
+.section__intro, .service-card__body, .service-detail__body, .service-detail__points li, .sms-intro__sub, .story-close__text em,
+.story-section__body, .svc-group__intro, .svc-intro p, .svc-path__desc, .svc__best, .svc__body p, .svc__list li, .teaser-service-desc { opacity: 1 !important; color: var(--text) !important; }
+.proof-item__label { font-size: 13px; }
+.bottom-cta__sub a { color: var(--primary) !important; }
