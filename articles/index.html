@@ -923,6 +923,10 @@
       </div>
       <a href="https://x.com/Ted_Cahall/status/2138610729062134035" target="_blank" rel="noopener" class="card-title">🧩 Hybrid Workflows: Deterministic Code Plus a Smaller LLM</a>
       <p class="card-body">This is a great example of a hybrid deterministic and non-deterministic workflow. They used common programming techniques to solve parts that did not require an LLM, but allowed them to use a low cost, smaller LLM for the non-deterministic portion.</p>
+      <a class="quote-box" href="https://x.com/dair_ai/status/2138297818075009290" target="_blank" rel="noopener">
+        <div class="quote-head"><span class="quote-name">DAIR.AI</span> <span class="quote-handle">@dair_ai &middot; Dec 30</span></div>
+        <div class="quote-text">AWS shared how they route requests across 1,289 sub-agents in AWS Support. Their training-free router lets Claude Haiku 4.5 match Opus 4.8&#x27;s routing accuracy at about 8% of Opus&#x27;s cost. The pipeline has three stages. Semantic search pulls candidates, a cross-encoder reranks them, and the LLM picks from the shortlist. Everything uses off-the-shelf models with no fine-tuning. The most useful finding is how many candidate sub-agents to show the LLM. Haiku 4.5 picks most accurately from a shortlist of 100 to 200. At 1,000 shuffled candidates, its recall falls to 65%. Opus 4.8 stays mostly flat from 50 to 1,000. Sorting candidates by relevance limits the drop for the smaller model. On the public AgentSearchBench with 9,759 agents, the same approach matches a fine-tuned retriever. If you route across hundreds of sub-agents with a small model, keep the shortlist under 200 and spend your effort on retrieval recall. Paper: Chat with Paper:</div>
+      </a>
       <a href="https://x.com/Ted_Cahall/status/2138610729062134035" target="_blank" rel="noopener" class="card-link">View on X →</a>
     </div>
 
